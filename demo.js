@@ -37,3 +37,19 @@ function factorial(n) {
     }
     return n * factorial(n - 1);
 }
+
+// function to check if a number is prime
+function isPrime(num) {
+    if (typeof num !== 'number' || !Number.isFinite(num) || !Number.isInteger(num)) {
+        return false;
+    }
+    if (num <= 1) {
+        return false;
+    }
+    for (let i = 2; i <= Math.sqrt(num); i++) {
+        if (num % i === 0) {
+            return false;
+        }
+    }
+    return true;
+}
