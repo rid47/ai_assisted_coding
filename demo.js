@@ -1,0 +1,28 @@
+// function to calculate the area of a cicrle
+function calculateCircleArea(radius) {
+    if (radius < 0) {
+        throw new Error("Radius cannot be negative");
+    }
+    return Math.PI * radius * radius;
+}
+
+// function to validate an email address using regex
+function validateEmail(email) {
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    return emailRegex.test(email);
+}
+
+
+// function to to fetch data from an API and log the response
+async function fetchData(url) {
+    try {
+        const response = await fetch(url);
+        if (!response.ok) {
+            throw new Error(`HTTP error! status: ${response.status}`);
+        }
+        const data = await response.json();
+        console.log(data);
+    } catch (error) {
+        console.error("Error fetching data:", error);
+    }
+}
