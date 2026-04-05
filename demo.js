@@ -40,6 +40,9 @@ function factorial(n) {
 
 // function to check if a number is prime
 function isPrime(num) {
+    if (typeof num !== 'number' || !Number.isFinite(num) || !Number.isInteger(num)) {
+        return false;
+    }
     if (num <= 1) {
         return false;
     }
