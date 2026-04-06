@@ -6,6 +6,14 @@ function calculateCircleArea(radius) {
     return Math.PI * radius * radius;
 }
 
+// function to calculate the area of a rectangle
+function calculateRectangleArea(width, height) {
+    if (width < 0 || height < 0) {
+        throw new Error("Width and height cannot be negative");
+    }
+    return width * height;
+}
+
 // function to validate an email address using regex
 function validateEmail(email) {
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
